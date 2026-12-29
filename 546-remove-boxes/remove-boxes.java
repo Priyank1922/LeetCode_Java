@@ -16,8 +16,6 @@ class Solution {
         }
 
         if (dp[l][r][k] != 0) return dp[l][r][k];
-
-        // Option 1: Remove the current group
         int ans = (k + 1) * (k + 1) + solve(boxes, l + 1, r, 0);
 
         
